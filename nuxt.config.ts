@@ -9,7 +9,10 @@ export default defineNuxtConfig({
       meta: [
         { name: 'description', content: 'A starter template for Nuxt 3 with TailwindCSS' },
       ],
-      link: [{ rel: 'stylesheet',href: 'https://fonts.googleapis.com/icon?family=Material+Icons' }],
+      link: [{ rel: 'stylesheet', href: 'https://fonts.googleapis.com/icon?family=Material+Icons' }],
     },
+  },
+  runtimeConfig: {
+    currentcyKey: process.env.CURRENT_API_KEY,
   },
 })
